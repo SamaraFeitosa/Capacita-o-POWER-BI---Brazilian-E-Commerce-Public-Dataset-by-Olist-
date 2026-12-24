@@ -32,13 +32,20 @@ O projeto foi estruturado para responder às seguintes perguntas estratégicas:
 6. **Análise e Conclusão:** Interpretação dos resultados obtidos para responder às perguntas de negócio e apontar melhorias futuras.
 
 
-##  Storytelling (DASHBOARD)
+##  Storytelling (ENTENDENDO O DASHBOARD)
 
 O que o Dahsbord comunica?
 
-<img width="936" height="525" alt="image" src="https://github.com/user-attachments/assets/89d0885c-5978-4223-a728-aa8dd1c68cb2" />
+<img width="923" height="525" alt="image" src="https://github.com/user-attachments/assets/f05896c1-ec29-4cf6-bc23-b8c363e03f5e" />
 
+No Dashboard foi aplicado Cards com resultados principais para vizualização rápida e prática. O filtro ajuda a aplicar parâmetros específicos nos gráficos.
 
+Foram gerados quatro gráficos principais:
+
+1. **Evolução do Faturamento no Tempo (Gráfico de Linhas):** Mostra a variação mensal do faturamento líquido ao longo do período analisado, destacando a sazonalidade e o crescimento.
+2. **Proporção de Pedidos por Status (Gráfico de Rosca):** Exibe a divisão percentual dos pedidos entre entregues, enviados, cancelados e demais status.
+3. **Top 10 Categorias Mais Vendidas (Gráfico de Barras Horizontais):** Apresenta o ranking das dez categorias com maior volume de produtos vendidos.
+4. **Faturamento por Estado (Treemap):** Ilustra a concentração geográfica da receita pelo Brasil, facilitando a comparação entre os estados.
 
 
 ## 💡 Storytelling e Conclusão
