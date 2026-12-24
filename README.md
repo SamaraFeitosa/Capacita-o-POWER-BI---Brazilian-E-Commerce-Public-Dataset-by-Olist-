@@ -8,7 +8,7 @@ Devido ao tamanho da base original, os dados não estão armazenados diretamente
 
 * **Base de dados:** [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 * **Período analisado:** 2016 a 2018.
-* **Principais tabelas utilizadas:** `olist_orders_dataset`, `olist_order_items_dataset`, `olist_products_dataset`, `olist_customers_dataset` e uma tabela dimensão calendário.
+* **Principais tabelas utilizadas:** `olist_orders_dataset`, `olist_order_items_dataset`, `olist_products_dataset`, `olist_customers_dataset`.
 
 Obs.: Foram analisados apenas quatro tabelas do projeto original do dataset. 
 
@@ -21,4 +21,29 @@ O projeto foi estruturado para responder às seguintes perguntas estratégicas:
 3. Qual é a proporção de pedidos por status e qual a taxa de cancelamento?
 4. Quais são as **Top 10 categorias** de produtos mais vendidas?
 5. Como o faturamento está distribuído pelos estados brasileiros?
+
+## 🚀 Fases do Processo de Criação
+
+1. **Coleta de Dados:** Download da base pública da Olist no Kaggle e importação das tabelas para o Power BI.
+2. **Limpeza e Tratamento:** No Power Query, os status dos pedidos foram traduzidos para o português e a coluna de data de compra (`order_purchase_timestamp`) foi corrigida de texto para data.
+3. **Modelagem:** Organização das tabelas, ligando a tabela principal de vendas à `dCalendario` e às demais dimensões.
+4. **Criação de Métricas (DAX):** Desenvolvimento das fórmulas para calcular os principais indicadores (Faturamento, Pedidos, Clientes, Ticket Médio e Cancelamentos).
+5. **Visualização e Design:** Construção dos cartões, filtros e gráficos com foco em limpeza visual, boa leitura e storytelling de dados.
+6. **Análise e Conclusão:** Interpretação dos resultados obtidos para responder às perguntas de negócio e apontar melhorias futuras.
+
+
+##  Storytelling (DASHBOARD)
+
+O que o Dahsbord comunica?
+
+<img width="936" height="525" alt="image" src="https://github.com/user-attachments/assets/89d0885c-5978-4223-a728-aa8dd1c68cb2" />
+
+
+
+
+## 💡 Storytelling e Conclusão
+
+Com esses dados, podemos ver que a operação da Olist apresentou um crescimento significativo a partir de 2017, movimentando **R$ 13,59 Mi** em **99 mil pedidos** (Ticket Médio de **R$ 136,68**), com alta eficiência logística (**97,02%** dos pedidos entregues e baixa taxa de cancelamento). Também fica claro que o faturamento se concentra fortemente no Sudeste e Sul — liderados por **São Paulo (R$ 5,20 Mi)**, **Rio de Janeiro**, **Minas Gerais** e **Rio Grande do Sul** — e nas categorias de **Cama Mesa e Banho**, **Beleza e Saúde** e **Esporte e Lazer**. Na prática, o projeto reforçou o valor de tratar e modelar bem os dados antes de criar os gráficos (com o erro da modelagem os resultados podem ser alterados, algo que foi observado e corrigido durante a realização do projeto), sendo uma análise voltada ao prazo de entrega e avaliação dos clientes.
+
+
 
